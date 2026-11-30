@@ -1,6 +1,6 @@
 # pgx-nng-calculator
 
-**Autor:** Juan Pablo Barraza. Alumno de Maestría en Bioinformática, UNIR México. Noviembre de 2026.
+**Autores:** Juan Pablo Barraza, José Ángel Fonseca Alva y Dulce Guadalupe Garnica Guzman. Alumnos de Maestría en Bioinformática, UNIR México. Noviembre de 2026.
 
 Calculadora del *Number Needed to Genotype* (NNG) a partir de una tabla de contingencia 2x2, en el contexto de un estudio de seguridad de farmacovigilancia.
 
@@ -19,8 +19,10 @@ Estimar a cuántos pacientes hay que genotipar para evitar una reacción adversa
 | Carpeta | Contenido |
 |---|---|
 | `analysis/` | Documento Quarto con la explicación y el código |
-| `data/` | Descripción de los datos de ejemplo |
+| `data/` | Datos de ejemplo, su descripción y el diccionario de datos |
 | `results/` | Reporte generado en HTML (descargar el archivo y abrirlo en un navegador) |
+
+Cada carpeta tiene su propio archivo `README.md`.
 
 ## Instrucciones de uso
 
@@ -33,6 +35,16 @@ Estimar a cuántos pacientes hay que genotipar para evitar una reacción adversa
 
 3. Abrir `pgx-nng-calculator.Rproj` en RStudio.
 4. Abrir `analysis/nng_calculator.qmd`, cambiar los cuatro conteos del primer bloque de código y pulsar **Render**.
+
+## Equipo
+
+| Integrante | Usuario de GitHub | Aportación |
+|---|---|---|
+| Juan Pablo Barraza | [JuanPablo-Barraza](https://github.com/JuanPablo-Barraza) | Responsable del repositorio: análisis, diccionario de datos y datos de ejemplo |
+| José Ángel Fonseca Alva | [AngelGor-2075](https://github.com/AngelGor-2075) | Guía para abrir el reporte |
+| Dulce Guadalupe Garnica Guzman | [garnicad10-max](https://github.com/garnicad10-max) | Descripción de los datos |
+
+Las aportaciones se incorporaron mediante solicitudes de cambios (*pull requests*).
 
 ## Licencia
 
