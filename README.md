@@ -1,6 +1,6 @@
 # pgx-nng-calculator
 
-**Autores:** Juan Pablo Barraza, José Ángel Fonseca Alva y Dulce Guadalupe Garnica Guzman. Alumnos de Maestría en Bioinformática, UNIR México. Noviembre de 2026.
+**Autores:** Juan Pablo Gesem Barraza Arellano, José Ángel Fonseca Alva y Dulce Guadalupe Garnica Guzman. Alumnos de Maestría en Bioinformática, UNIR México. Noviembre de 2026.
 
 Calculadora del *Number Needed to Genotype* (NNG) a partir de una tabla de contingencia 2x2, en el contexto de un estudio de seguridad de farmacovigilancia.
 
@@ -40,7 +40,7 @@ Cada carpeta tiene su propio archivo `README.md`.
 
 | Integrante | Usuario de GitHub | Aportación |
 |---|---|---|
-| Juan Pablo Barraza | [JuanPablo-Barraza](https://github.com/JuanPablo-Barraza) | Responsable del repositorio: análisis, diccionario de datos y datos de ejemplo |
+| Juan Pablo Gesem Barraza Arellano | [JuanPablo-Barraza](https://github.com/JuanPablo-Barraza) | Responsable del repositorio: análisis, diccionario de datos y datos de ejemplo |
 | José Ángel Fonseca Alva | [AngelGor-2075](https://github.com/AngelGor-2075) | Guía para abrir el reporte |
 | Dulce Guadalupe Garnica Guzman | [garnicad10-max](https://github.com/garnicad10-max) | Descripción de los datos |
 
